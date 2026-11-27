@@ -147,6 +147,7 @@ class InternalBridge {
             'force': force,
             'debugGeography': flow.debugGeography.value,
             'policyUrl': flow.privacyPolicyUrl,
+            'consentSyncId': flow.consentSyncId,
           },
         ) ??
         0;

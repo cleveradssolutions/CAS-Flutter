@@ -34,6 +34,7 @@ class ConsentFlow {
   /// Create Consent Flow form to show.
   ConsentFlow.create({
     this.privacyPolicyUrl,
+    this.consentSyncId,
     this.debugGeography = PrivacyGeography.unknown,
     this.onDismissed,
   });
@@ -45,6 +46,11 @@ class ConsentFlow {
 
   /// (Optional) Override a link to the App's Privacy Policy in the consent form.
   String? privacyPolicyUrl;
+
+  /// (Optional) The consent sync ID used to sync the user consent status with the UMP SDK.
+  ///
+  /// Must be a UUID string matching `^[0-9a-zA-Z+.=/_-$,{}]{22,150}$` (22–150 characters).
+  String? consentSyncId;
 
   /// Sets the debug geography for testing purposes.
   ///

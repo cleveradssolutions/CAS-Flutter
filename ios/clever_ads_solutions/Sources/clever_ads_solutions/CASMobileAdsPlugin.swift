@@ -99,6 +99,7 @@ public class CASMobileAdsPlugin: NSObject, FlutterPlugin {
                 flow.forceTesting = true
             }
             flow.privacyPolicyUrl = call.argument("policyUrl")
+            flow.consentSyncId = call.argument("consentSyncId")
 
             var resultOnce: FlutterResult? = result
             flow.withCompletionHandler { status in

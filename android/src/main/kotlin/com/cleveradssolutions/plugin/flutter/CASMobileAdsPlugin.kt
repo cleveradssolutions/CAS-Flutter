@@ -151,6 +151,7 @@ class CASMobileAdsPlugin : FlutterPlugin, ActivityAware, MethodChannel.MethodCal
                 }
 
                 flow.privacyPolicyUrl = call.argument("policyUrl")
+                flow.consentSyncId = call.argument("consentSyncId")
                 flow.dismissListener = FlutterResultListener(result)
                 if (call.argument<Boolean>("force") == true) {
                     flow.show()
