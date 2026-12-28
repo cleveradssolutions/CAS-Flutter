@@ -1,3 +1,11 @@
+## 4.9.0
+- Updated the [Android SDK to 4.9.0](https://github.com/cleveradssolutions/CAS-Android/releases/tag/4.9.0) and [iOS SDK to 4.9.0](https://github.com/cleveradssolutions/CAS-iOS/releases).
+- [Android] The default Google adapter is now the Google Next SDK.
+- Numerous mediation adapter certifications and fixes.
+- New adapter for Apptimism.
+- New adapter for BidMachine.
+- [Android] Added alternative adapter for Pangle CSJ. Mainland China traffic only; use either this or global Pangle, not both.
+
 ## 4.8.3
 - Updated the [Android SDK to 4.8.3](https://github.com/cleveradssolutions/CAS-Android/releases) and [iOS SDK to 4.8.3](https://github.com/cleveradssolutions/CAS-iOS/releases).
 - Added a new `CASMoblieAds.reportPurchase(PurchaseInfo)` function for collecting in-app purchase information with automatic reporting to Tenjin.

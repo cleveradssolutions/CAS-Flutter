@@ -1,7 +1,7 @@
 import os
 
-_PLUGIN_VERSION = "4.8.3"
-_CAS_VERSION = "4.8.3"
+_PLUGIN_VERSION = "4.9.0"
+_CAS_VERSION = "4.9.0"
 
 # Plugin publishing flow (from the project root):
 # python3 updater.py

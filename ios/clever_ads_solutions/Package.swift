@@ -15,7 +15,7 @@ let package = Package(
         .package(name: "FlutterFramework", path: "../FlutterFramework"),
         .package(
             url: "https://github.com/cleveradssolutions/CAS-iOS.git",
-            .upToNextMinor(from: "4.8.3")
+            .upToNextMinor(from: "4.9.0")
         ),
     ],
     targets: [
